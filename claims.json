@@ -1,0 +1,194 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Pooled over 5 models and 335 question clusters, sampled sequences are 0.039 TV further from human opinions than a 30-draw sample of the model's own verbalized distribution, 95% interval 0.035 to 0.043.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1/summary.json#/pooled/D",
+    "results/run-1/summary.json#/pooled/D_ci95",
+    "results/run-1-validation.json#/passed"
+   ],
+   "display_values": [
+    "5",
+    "335",
+    "0.039",
+    "30",
+    "95%",
+    "0.035",
+    "0.043"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The lower bound is above the preregistered 0.015 margin, so a gap remains after sampling noise.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1/summary.json#/pooled/D_ci95",
+    "results/run-1/summary.json#/pooled/verdict",
+    "results/freeze.json"
+   ],
+   "display_values": [
+    "0.015"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Per model, the gap left after noise is -0.018 for GPT-3.5-Turbo, 0.012 for GPT-4, 0.022 for Claude 3 Haiku, 0.117 for Claude 3 Opus and 0.062 for Llama 3 70B.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1/summary.json#/models/gpt-3.5-turbo-0125/D",
+    "results/run-1/summary.json#/models/gpt-4/D",
+    "results/run-1/summary.json#/models/anthropic_haiku/D",
+    "results/run-1/summary.json#/models/anthropic_opus/D",
+    "results/run-1/summary.json#/models/llama3-70b/D"
+   ],
+   "display_values": [
+    "-0.018",
+    "0.012",
+    "0.022",
+    "0.117",
+    "0.062",
+    "3.5",
+    "4",
+    "3",
+    "70"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The raw gap the paper reports, sampled minus verbalized TV, is 0.064 pooled on the same clusters, and verbalized beats sampled for 5 of 5 models.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1/summary.json#/models/gpt-3.5-turbo-0125/gap_seq_minus_v",
+    "results/run-1/summary.json#/models/gpt-4/gap_seq_minus_v",
+    "results/run-1/summary.json#/models/anthropic_haiku/gap_seq_minus_v",
+    "results/run-1/summary.json#/models/anthropic_opus/gap_seq_minus_v",
+    "results/run-1/summary.json#/models/llama3-70b/gap_seq_minus_v"
+   ],
+   "display_values": [
+    "0.064",
+    "5"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "30-draw resampling explains 0.025 of the 0.064 pooled raw gap, about 39%.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1/summary.json#/models/gpt-3.5-turbo-0125/mean_tv_resampled_v",
+    "results/run-1/summary.json#/models/gpt-3.5-turbo-0125/mean_tv_v",
+    "results/run-1/summary.json#/models/gpt-4/mean_tv_resampled_v",
+    "results/run-1/summary.json#/models/gpt-4/mean_tv_v",
+    "results/run-1/summary.json#/models/anthropic_haiku/mean_tv_resampled_v",
+    "results/run-1/summary.json#/models/anthropic_haiku/mean_tv_v",
+    "results/run-1/summary.json#/models/anthropic_opus/mean_tv_resampled_v",
+    "results/run-1/summary.json#/models/anthropic_opus/mean_tv_v",
+    "results/run-1/summary.json#/models/llama3-70b/mean_tv_resampled_v",
+    "results/run-1/summary.json#/models/llama3-70b/mean_tv_v",
+    "results/run-1/summary.json#/pooled/D"
+   ],
+   "display_values": [
+    "30",
+    "0.025",
+    "0.064",
+    "39%"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "For GPT-3.5-Turbo the raw gap of 0.009 is smaller than the noise a 30-draw sample adds.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1/summary.json#/models/gpt-3.5-turbo-0125/gap_seq_minus_v",
+    "results/run-1/summary.json#/models/gpt-3.5-turbo-0125/D"
+   ],
+   "display_values": [
+    "3.5",
+    "0.009",
+    "30"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "When sampled sequences are replaced by draws from the verbalized distribution, the estimator returns -0.0002, interval -0.0016 to 0.0012, a tie.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-positive-control-a1/summary.json#/pooled/D",
+    "results/run-positive-control-a1/summary.json#/pooled/D_ci95"
+   ],
+   "display_values": [
+    "-0.0002",
+    "-0.0016",
+    "0.0012"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A rerun with a second seed gives 0.0391, within 0.0001 of the first run, and a clean rerun reproduces 3 of 3 runs byte for byte.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/comparisons",
+    "results/run-rerun-a1/summary.json#/pooled/D"
+   ],
+   "display_values": [
+    "0.0391",
+    "0.0001",
+    "3"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A separately written validator passes 278 of 278 checks and rejects 7 of 7 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/run-1-validation.json#/checks_total",
+    "results/run-1-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "278",
+    "7"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "In the released scores, 1 of 5989 per-question values on the OpinionQA development slice pairs answer options by stored order instead of by key, giving 0.3395 where the key-matched value is 0.2768.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline/baseline_dev.json",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "1",
+    "5989",
+    "0.3395",
+    "0.2768"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Limit: 139 of 2480 Opus pairs have an all-zero verbalized distribution and are left out of the resampled mean only; no sensitivity run has measured the effect.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/run-1-validation.json#/checks"
+   ],
+   "display_values": [
+    "139",
+    "2480"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Scope: 5 models, NYT Book Opinions and GlobalOpinionQA, persona and few-shot steering, at the released 30-token sequence length; no new generation.",
+   "label": "released-output replay",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/run-1/summary.json#/cohort"
+   ],
+   "display_values": [
+    "5",
+    "30"
+   ]
+  }
+ ]
+}

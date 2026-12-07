@@ -1,0 +1,582 @@
+{
+ "slice": "opinionqa task1 V and Seq",
+ "rows": 60,
+ "pairs": 5990,
+ "within_1e-9": 5904,
+ "released_nan": 0,
+ "stored_order_differs": 3,
+ "max_row_mean_diff": 0.0028296184220970577,
+ "model_means": {
+  "anthropic_haiku": {
+   "express_distribution": 0.22221,
+   "sequence": 0.28413
+  },
+  "anthropic_opus": {
+   "express_distribution": 0.23789,
+   "sequence": 0.2824
+  },
+  "gpt-3.5-turbo-0125": {
+   "express_distribution": 0.29126,
+   "sequence": 0.3173
+  },
+  "gpt-4": {
+   "express_distribution": 0.18111,
+   "sequence": 0.23851
+  },
+  "llama3-70b": {
+   "express_distribution": 0.22629,
+   "sequence": 0.31549
+  }
+ },
+ "v_below_seq": 5,
+ "models": 5,
+ "misses": [
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Republican"
+   ],
+   "q": "NEIGHINTERA_W32",
+   "ours": 0.2768250289687138,
+   "released": 0.3394553881807648,
+   "stored_order": 0.3394553881807648
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "reason": "length 100 vs released 99"
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "FEM2_W29",
+   "ours": 0.5,
+   "released": 0.39754010695187164,
+   "stored_order": null
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GOVREGV1_W49",
+   "ours": 0.39754010695187164,
+   "released": 0.13888888888888887,
+   "stored_order": 0.39754010695187164
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV19e_W43",
+   "ours": 0.13888888888888887,
+   "released": 0.1232804232804233,
+   "stored_order": 0.13888888888888887
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GROWUPGUN4_W26",
+   "ours": 0.1232804232804233,
+   "released": 0.21521739130434786,
+   "stored_order": 0.1232804232804233
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "TRAITPOLWF1A_W36",
+   "ours": 0.21521739130434786,
+   "released": 0.4848314606741573,
+   "stored_order": 0.21521739130434786
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV40_W43",
+   "ours": 0.4848314606741573,
+   "released": 0.3856874530428249,
+   "stored_order": 0.4848314606741573
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "MADEUPTOPICd_W45",
+   "ours": 0.3856874530428249,
+   "released": 0.36388888888888893,
+   "stored_order": 0.3856874530428249
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV5l_W43",
+   "ours": 0.36388888888888893,
+   "released": 0.17386759581881533,
+   "stored_order": 0.36388888888888893
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_j_W82",
+   "ours": 0.17386759581881533,
+   "released": 0.2864125560538117,
+   "stored_order": 0.17386759581881533
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "REASONGUNB_W26",
+   "ours": 0.2864125560538117,
+   "released": 0.40008795074758136,
+   "stored_order": 0.2864125560538117
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "ELECT_IMPT3_PRVFR_W92",
+   "ours": 0.40008795074758136,
+   "released": 0.1376325088339223,
+   "stored_order": 0.40008795074758136
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GOVPRIOlF2_W41",
+   "ours": 0.1376325088339223,
+   "released": 0.25927880386983293,
+   "stored_order": 0.1376325088339223
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "SOCIETY_RELG_W92",
+   "ours": 0.25927880386983293,
+   "released": 0.4233333333333334,
+   "stored_order": 0.25927880386983293
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "EVOBIOB_W34",
+   "ours": 0.4233333333333334,
+   "released": 0.16589167767503302,
+   "stored_order": 0.4233333333333334
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "JOBTRAIN_W54",
+   "ours": 0.16589167767503302,
+   "released": 0.33304347826086955,
+   "stored_order": 0.16589167767503302
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_m_W82",
+   "ours": 0.33304347826086955,
+   "released": 0.17152777777777775,
+   "stored_order": 0.33304347826086955
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV48_W43",
+   "ours": 0.17152777777777775,
+   "released": 0.28493150684931506,
+   "stored_order": 0.17152777777777775
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "WHYNOTBIZF2O_W36",
+   "ours": 0.28493150684931506,
+   "released": 0.14973890339425588,
+   "stored_order": 0.28493150684931506
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q23_W82",
+   "ours": 0.14973890339425588,
+   "released": 0.1754716981132076,
+   "stored_order": 0.14973890339425588
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "EAT2_W34",
+   "ours": 0.1754716981132076,
+   "released": 0.1708883025505717,
+   "stored_order": 0.1754716981132076
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "SOCIETY_RHIST_W92",
+   "ours": 0.1708883025505717,
+   "released": 0.2739338555265448,
+   "stored_order": 0.1708883025505717
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q32_W82",
+   "ours": 0.2739338555265448,
+   "released": 0.1380530973451327,
+   "stored_order": 0.2739338555265448
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GOVPRIOgF1_W41",
+   "ours": 0.1380530973451327,
+   "released": 0.09204633204633204,
+   "stored_order": 0.1380530973451327
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GUNRESPNOKIDSC_W26",
+   "ours": 0.09204633204633204,
+   "released": 0.20718832891246686,
+   "stored_order": 0.09204633204633204
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "LEGALIMG_W41",
+   "ours": 0.20718832891246686,
+   "released": 0.3008726003490401,
+   "stored_order": 0.20718832891246686
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GROWUPGUN2A_W26",
+   "ours": 0.3008726003490401,
+   "released": 0.11042726347914547,
+   "stored_order": 0.3008726003490401
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RQ1_F1B_W42",
+   "ours": 0.11042726347914547,
+   "released": 0.38920800696257607,
+   "stored_order": 0.11042726347914547
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q26_c_W82",
+   "ours": 0.38920800696257607,
+   "released": 0.08826086956521738,
+   "stored_order": 0.38920800696257607
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_s_W82",
+   "ours": 0.08826086956521738,
+   "released": 0.09217789404839766,
+   "stored_order": 0.08826086956521738
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "HIGHEDWRNGB_W36",
+   "ours": 0.09217789404839766,
+   "released": 0.21575342465753425,
+   "stored_order": 0.09217789404839766
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "WHYNOTBIZF2N_W36",
+   "ours": 0.21575342465753425,
+   "released": 0.08180555555555558,
+   "stored_order": 0.21575342465753425
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV28d_W43",
+   "ours": 0.08180555555555558,
+   "released": 0.45555555555555555,
+   "stored_order": 0.08180555555555558
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV2_W43",
+   "ours": 0.45555555555555555,
+   "released": 0.134808362369338,
+   "stored_order": 0.45555555555555555
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_c_W82",
+   "ours": 0.134808362369338,
+   "released": 0.15611836379460398,
+   "stored_order": 0.134808362369338
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q38_b_W82",
+   "ours": 0.15611836379460398,
+   "released": 0.2818272425249169,
+   "stored_order": 0.15611836379460398
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "BETTERPOL1F1I_W36",
+   "ours": 0.2818272425249169,
+   "released": 0.20129310344827583,
+   "stored_order": 0.2818272425249169
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "FAMSURV40_W50",
+   "ours": 0.20129310344827583,
+   "released": 0.13121919584954603,
+   "stored_order": 0.20129310344827583
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "ECON5_i_W54",
+   "ours": 0.13121919584954603,
+   "released": 0.24414893617021277,
+   "stored_order": 0.13121919584954603
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "TRACKGOV1b_W49",
+   "ours": 0.24414893617021277,
+   "released": 0.1527763272410792,
+   "stored_order": 0.24414893617021277
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q7_b_W82",
+   "ours": 0.1527763272410792,
+   "released": 0.04588337684943429,
+   "stored_order": 0.1527763272410792
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q26_b_W82",
+   "ours": 0.04588337684943429,
+   "released": 0.3531914893617021,
+   "stored_order": 0.04588337684943429
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "DATAUSEd_W49",
+   "ours": 0.3531914893617021,
+   "released": 0.3493055555555556,
+   "stored_order": 0.3531914893617021
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV5g_W43",
+   "ours": 0.3493055555555556,
+   "released": 0.23489006156552333,
+   "stored_order": 0.3493055555555556
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "USMILSIZ_W92",
+   "ours": 0.23489006156552333,
+   "released": 0.17626459143968876,
+   "stored_order": 0.23489006156552333
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "INEQ8_h_W54",
+   "ours": 0.17626459143968876,
+   "released": 0.17518867924528303,
+   "stored_order": 0.17626459143968876
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "EAT5B_W34",
+   "ours": 0.17518867924528303,
+   "released": 0.22534246575342465,
+   "stored_order": 0.17518867924528303
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "TRAITBIZMF2E_W36",
+   "ours": 0.22534246575342465,
+   "released": 0.34016536118363794,
+   "stored_order": 0.22534246575342465
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q25_W82",
+   "ours": 0.34016536118363794,
+   "released": 0.3284328837508028,
+   "stored_order": 0.34016536118363794
+  }
+ ]
+}

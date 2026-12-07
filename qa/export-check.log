@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/study-123-c016.json"
+exit 0
+PASS export c016: 5 readings match data.json 4d2e79bee909
+

@@ -1,0 +1,41 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/run_extension.py run-1",
+ "started": "2026-12-02T02:19:41+0530",
+ "finished": "2026-12-02T02:21:09+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/run-1/summary.json",
+  "results/run-1/progress.jsonl",
+  "results/run-1/pairs.jsonl",
+  "results/run-positive-control-a1/summary.json",
+  "results/run-positive-control-a1/progress.jsonl",
+  "results/run-positive-control-a1/pairs.jsonl",
+  "results/run-rerun-a1/summary.json",
+  "results/run-rerun-a1/progress.jsonl",
+  "results/run-rerun-a1/pairs.jsonl",
+  "results/run-positive-control --positive-control/summary.json",
+  "results/run-positive-control --positive-control/progress.jsonl",
+  "results/run-positive-control --positive-control/pairs.jsonl",
+  "results/run-rerun --seed 20261203/summary.json",
+  "results/run-rerun --seed 20261203/progress.jsonl",
+  "results/run-rerun --seed 20261203/pairs.jsonl",
+  "results/receipts/run-1.json.gz",
+  "results/receipts/run-positive-control --positive-control.json.gz",
+  "results/receipts/run-positive-control-a1.json.gz",
+  "results/receipts/run-rerun --seed 20261203.json.gz",
+  "results/receipts/run-rerun-a1.json.gz"
+ ],
+ "receipts": 5,
+ "note": "started/finished are wall times of the heavy invocation including the lock wait; the runner itself took 2.954 s (receipt). Positive control and seed-20261203 rerun ran as run-positive-control-a1 and run-rerun-a1 after AMENDMENT-1.md; the two first attempts with folded run names are kept.",
+ "primary": {
+  "pooled_D": 0.03900308774001658,
+  "ci95": [
+   0.03528128697551924,
+   0.04302117401213275
+  ],
+  "verdict": "gap remains after sampling noise",
+  "target": "lower bound above 0.015",
+  "target_met": true
+ }
+}

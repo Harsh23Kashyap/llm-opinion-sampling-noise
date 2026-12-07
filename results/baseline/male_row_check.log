@@ -1,0 +1,4 @@
+questions in file 100 with equal option counts 99 released 99
+dropped ['FEM2_W29']
+pairs within 1e-9 after dropping 99 of 99
+FEM2_W29 model keys ['A', 'B', 'C', 'D', 'E'] human keys []

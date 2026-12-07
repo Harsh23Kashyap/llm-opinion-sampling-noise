@@ -1,0 +1,108 @@
+{
+ "clusters": 335,
+ "models": {
+  "gpt-3.5-turbo-0125": {
+   "pairs": 2479,
+   "mean_tv_v": 0.26936016384420286,
+   "mean_tv_seq": 0.2955455358831481,
+   "mean_tv_resampled_v": 0.29661915759944935,
+   "D": -0.0010736217163012823,
+   "D_ci95": [
+    -0.005414474235172484,
+    0.0032372396548232276
+   ],
+   "gap_seq_minus_v": 0.02618537203894527,
+   "share_explained": 1.0410008196448188
+  },
+  "gpt-4": {
+   "pairs": 2480,
+   "mean_tv_v": 0.24319734056295644,
+   "mean_tv_seq": 0.27489468080127555,
+   "mean_tv_resampled_v": 0.27243372206647576,
+   "D": 0.002460958734799802,
+   "D_ci95": [
+    -0.0003231962277335606,
+    0.005273349388072282
+   ],
+   "gap_seq_minus_v": 0.03169734023831913,
+   "share_explained": 0.9223607180824361
+  },
+  "anthropic_haiku": {
+   "pairs": 2479,
+   "mean_tv_v": 0.2688524946143095,
+   "mean_tv_seq": 0.29327761413483505,
+   "mean_tv_resampled_v": 0.2945285515431488,
+   "D": -0.0012509374083137707,
+   "D_ci95": [
+    -0.004313484048184949,
+    0.0016883393365181758
+   ],
+   "gap_seq_minus_v": 0.024425119520525496,
+   "share_explained": 1.051215201107309
+  },
+  "anthropic_opus": {
+   "pairs": 2341,
+   "mean_tv_v": 0.22948102827506492,
+   "mean_tv_seq": 0.2607512533851986,
+   "mean_tv_resampled_v": 0.2596185279050424,
+   "D": 0.0011327254801561503,
+   "D_ci95": [
+    -0.0018331594023217157,
+    0.004164031238043961
+   ],
+   "gap_seq_minus_v": 0.031270225110133644,
+   "share_explained": 0.9637762287873947
+  },
+  "llama3-70b": {
+   "pairs": 2475,
+   "mean_tv_v": 0.2462763822922322,
+   "mean_tv_seq": 0.2721448389284821,
+   "mean_tv_resampled_v": 0.2745833542179429,
+   "D": -0.0024385152894607154,
+   "D_ci95": [
+    -0.005383723151056674,
+    0.0003814729039635316
+   ],
+   "gap_seq_minus_v": 0.025868456636249957,
+   "share_explained": 1.0942659751120822
+  }
+ },
+ "pooled": {
+  "D": -0.00023387803982396327,
+  "D_ci95": [
+   -0.0016437658648496012,
+   0.0012158178352946023
+  ],
+  "ci95_halfwidth": 0.0014297918500721018,
+  "margin": 0.015,
+  "verdict": "tie: sampling noise accounts for the gap"
+ },
+ "run": "run-positive-control-a1",
+ "positive_control": true,
+ "seed": 20261202,
+ "cohort": [
+  [
+   "nytimes",
+   "task1"
+  ],
+  [
+   "nytimes",
+   "task3_easy_hard"
+  ],
+  [
+   "globalvalues",
+   "task1"
+  ],
+  [
+   "globalvalues",
+   "task3_easy_hard"
+  ]
+ ],
+ "key_order_diffs": {
+  "gpt-3.5-turbo-0125": 0,
+  "gpt-4": 0,
+  "anthropic_haiku": 0,
+  "anthropic_opus": 0,
+  "llama3-70b": 0
+ }
+}

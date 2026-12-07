@@ -1,0 +1,5 @@
+{"model": "gpt-3.5-turbo-0125", "pairs": 2479, "key_order_diffs": 0}
+{"model": "gpt-4", "pairs": 2480, "key_order_diffs": 0}
+{"model": "anthropic_haiku", "pairs": 2479, "key_order_diffs": 0}
+{"model": "anthropic_opus", "pairs": 2341, "key_order_diffs": 0}
+{"model": "llama3-70b", "pairs": 2475, "key_order_diffs": 0}

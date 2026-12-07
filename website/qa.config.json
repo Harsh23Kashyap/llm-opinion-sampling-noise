@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-123-bench"],
+  "steps": [
+    {"name": "choose a cluster", "actions": [{"select": ["#cluster", "c043"]}], "expect": [{"text": ["#case-title", "Chronicles By Bob Dylan"]}]},
+    {"name": "compare two models", "actions": [{"select": ["#cmp-b", "llama3-70b"]}], "expect": [{"text": ["#compare", "Llama 3 70B"]}]},
+    {"name": "open methods", "actions": [{"click": "details:nth-of-type(4) summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

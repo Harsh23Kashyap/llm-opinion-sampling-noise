@@ -1,0 +1,65 @@
+{
+ "paper": {
+  "title": "Benchmarking Distributional Alignment of Large Language Models",
+  "version": "arXiv 2411.05403v1",
+  "url": "https://arxiv.org/abs/2411.05403v1",
+  "pdf_sha256": "1ec8e39c74f2ad66a1d23f9fc0aba330bf85f61cd8e92947618bcae55366a5dc"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Problem Statement",
+  "3.1 Distributional Estimation Method (skimmed except Eq. 2 and the verbalize definition)",
+  "4 Experiments",
+  "Limitations"
+ ],
+ "pages_total": 25,
+ "pages_read": 10,
+ "pages_skimmed": 15,
+ "figures_total": 13,
+ "figures_inspected": [
+  "Table 1 (a) and (b), read from the LaTeX source with all numeric values",
+  "Figure 1 caption only (image not viewed)",
+  "Section 4 figure 'Steering Method and Dataset' caption only (image not viewed)",
+  "Section 4 figure 'Models assume Democrats read more than Republicans' caption only (image not viewed)"
+ ],
+ "code": {
+  "repo": "https://github.com/nicolemeister/benchmarking-distributional-alignment",
+  "commit": "36869b56b214b5ddce13dc234d62b4cbce3706cd",
+  "license": "none (no LICENSE file)",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 53
+   },
+   {
+    "path": "lm_steering_eval.py",
+    "lines": 58
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "lm_steering.py",
+   "reason": "generation needs paid API keys; not reproduced"
+  },
+  {
+   "path": "temperature_scaling.py",
+   "reason": "not on the scoring path chosen at this stage"
+  },
+  {
+   "path": "eval_utils.py",
+   "reason": "function list only; body to be read in the reproduction stage"
+  },
+  {
+   "path": "analysis/*.ipynb",
+   "reason": "figure notebooks, not needed for Table 1"
+  }
+ ],
+ "open_questions": [
+  "Majority Vote baseline: the text says 0.707 while Table 1a says 0.712 plus or minus 0.013; which is correct?",
+  "How eval_utils.distrib_alignment_leaderboard bootstraps (unit of resampling) is not yet read.",
+  "Table 1a averages persona and few-shot steering over three datasets; whether the no-steering task0 rows are excluded must be checked in code."
+ ]
+}

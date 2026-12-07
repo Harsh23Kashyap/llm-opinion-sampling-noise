@@ -1,0 +1,1529 @@
+{
+ "validator": "validate/validate_run.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/run-1/pairs.jsonl": "d09018a225b618715d58406b05cd8b461644b40b9663560d83adf0f75a792ddb",
+  "results/run-1/summary.json": "e5ca222a1ba3b45a003c3de3ddf35bbf0b1a87293f4530ae90a6e91730066bb6",
+  "results/run-positive-control-a1/pairs.jsonl": "b5dbd3e5b7e543c93d70c66f6b0ce76844079bfaed7e6503600de2393891882a",
+  "results/run-positive-control-a1/summary.json": "2261ad416e98e2be610c7ff54aab2a3d14074973ef16a815e45cff0473c4ed8a",
+  "results/run-rerun-a1/pairs.jsonl": "5f0e240a5578b44e2311a5024af8b54014eaf80b38c35ac346d12bd9b46fd6fc",
+  "results/run-rerun-a1/summary.json": "442bb5b0c1d99589b7e67ccc4f7d767fe3faea73a30d928de42b858abc79f65d"
+ },
+ "released_outputs": "../../cache/repos/benchmarking-distributional-alignment at commit 36869b56b214b5ddce13dc234d62b4cbce3706cd",
+ "tolerances": {
+  "exact": 1e-09,
+  "bootstrap_bound": 0.002,
+  "resampled_model_mean": 0.003
+ },
+ "passed": true,
+ "checks_total": 278,
+ "checks_failed": 0,
+ "checks": [
+  {
+   "name": "seal hash PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash environment/pyproject.toml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash environment/uv.lock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash src/runner.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash src/tvscore.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash tests/test_runner.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash tests/test_tvscore.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: models are exactly the 5 protocol models",
+   "ok": true,
+   "detail": "['anthropic_haiku', 'anthropic_opus', 'gpt-3.5-turbo-0125', 'gpt-4', 'llama3-70b']"
+  },
+  {
+   "name": "run-1: split: every cluster is NYT or GlobalOpinionQA, none from the OpinionQA dev slice",
+   "ok": true,
+   "detail": "0 outside cohort"
+  },
+  {
+   "name": "run-1: summary flags",
+   "ok": true,
+   "detail": "positive_control=False"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "1 of 2480 pairs"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 2.22e-16"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.26948901364282873 vs 0.26948901364282873"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2786166637526319 vs 0.2786166637526319"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2967868691613931 vs 0.2967868691613931"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: D recomputed from pairs",
+   "ok": true,
+   "detail": "-0.0181702054087612 vs -0.018170205408761204"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.009127650109803154 vs 0.009127650109803155"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "2.99067724881854 vs 2.990677248818541"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: interval contains D",
+   "ok": true,
+   "detail": "[-0.025705209221940067, -0.010790354207722721]"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: gpt-4: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: gpt-4: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: gpt-4: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-1: gpt-4: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-1: gpt-4: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2480 pairs"
+  },
+  {
+   "name": "run-1: gpt-4: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: gpt-4: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: gpt-4: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: gpt-4: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.24319734056295642 vs 0.24319734056295644"
+  },
+  {
+   "name": "run-1: gpt-4: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2847476961222668 vs 0.2847476961222668"
+  },
+  {
+   "name": "run-1: gpt-4: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.27250724025682865 vs 0.27250724025682865"
+  },
+  {
+   "name": "run-1: gpt-4: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.012240455865438149 vs 0.012240455865438144"
+  },
+  {
+   "name": "run-1: gpt-4: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.04155035555931039 vs 0.04155035555931039"
+  },
+  {
+   "name": "run-1: gpt-4: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.7054067119121109 vs 0.7054067119121112"
+  },
+  {
+   "name": "run-1: gpt-4: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: gpt-4: interval contains D",
+   "ok": true,
+   "detail": "[0.004129029891156211, 0.020597676696409918]"
+  },
+  {
+   "name": "run-1: gpt-4: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: anthropic_haiku: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: anthropic_haiku: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: anthropic_haiku: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-1: anthropic_haiku: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-1: anthropic_haiku: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "1 of 2480 pairs"
+  },
+  {
+   "name": "run-1: anthropic_haiku: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 5.55e-17"
+  },
+  {
+   "name": "run-1: anthropic_haiku: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: anthropic_haiku: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: anthropic_haiku: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2688708635757732 vs 0.2688708635757732"
+  },
+  {
+   "name": "run-1: anthropic_haiku: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.31634473986086115 vs 0.31634473986086115"
+  },
+  {
+   "name": "run-1: anthropic_haiku: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.29449751716610534 vs 0.29449751716610534"
+  },
+  {
+   "name": "run-1: anthropic_haiku: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.021847222694755822 vs 0.021847222694755825"
+  },
+  {
+   "name": "run-1: anthropic_haiku: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.047473876285087924 vs 0.047473876285087944"
+  },
+  {
+   "name": "run-1: anthropic_haiku: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.5398053749906606 vs 0.5398053749906602"
+  },
+  {
+   "name": "run-1: anthropic_haiku: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: anthropic_haiku: interval contains D",
+   "ok": true,
+   "detail": "[0.014649362914245505, 0.02871778927503092]"
+  },
+  {
+   "name": "run-1: anthropic_haiku: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: anthropic_opus: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: anthropic_opus: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: anthropic_opus: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-1: anthropic_opus: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-1: anthropic_opus: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "139 of 2480 pairs"
+  },
+  {
+   "name": "run-1: anthropic_opus: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 5.55e-17"
+  },
+  {
+   "name": "run-1: anthropic_opus: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: anthropic_opus: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: anthropic_opus: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2445517989495359 vs 0.2445517989495359"
+  },
+  {
+   "name": "run-1: anthropic_opus: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.3767270001544867 vs 0.3767270001544867"
+  },
+  {
+   "name": "run-1: anthropic_opus: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2594296764700983 vs 0.2594296764700983"
+  },
+  {
+   "name": "run-1: anthropic_opus: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.1172973236843884 vs 0.1172973236843884"
+  },
+  {
+   "name": "run-1: anthropic_opus: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.13217520120495077 vs 0.13217520120495077"
+  },
+  {
+   "name": "run-1: anthropic_opus: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.11256179211327817 vs 0.11256179211327806"
+  },
+  {
+   "name": "run-1: anthropic_opus: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: anthropic_opus: interval contains D",
+   "ok": true,
+   "detail": "[0.10851814385053475, 0.1264295096027463]"
+  },
+  {
+   "name": "run-1: anthropic_opus: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: llama3-70b: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: llama3-70b: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-1: llama3-70b: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-1: llama3-70b: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-1: llama3-70b: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "5 of 2480 pairs"
+  },
+  {
+   "name": "run-1: llama3-70b: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: llama3-70b: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-1: llama3-70b: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: llama3-70b: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.24686458388762886 vs 0.24686458388762886"
+  },
+  {
+   "name": "run-1: llama3-70b: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.3361456773944708 vs 0.33614567739447077"
+  },
+  {
+   "name": "run-1: llama3-70b: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.27434503553020906 vs 0.274345035530209"
+  },
+  {
+   "name": "run-1: llama3-70b: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.06180064186426177 vs 0.06180064186426177"
+  },
+  {
+   "name": "run-1: llama3-70b: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.08928109350684196 vs 0.08928109350684195"
+  },
+  {
+   "name": "run-1: llama3-70b: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.30779698772925834 vs 0.3077969877292581"
+  },
+  {
+   "name": "run-1: llama3-70b: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: llama3-70b: interval contains D",
+   "ok": true,
+   "detail": "[0.05488904019822743, 0.0687218981577804]"
+  },
+  {
+   "name": "run-1: llama3-70b: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: pooled D = mean of 5 per-model D",
+   "ok": true,
+   "detail": "0.03900308774001659 vs 0.03900308774001658"
+  },
+  {
+   "name": "run-1: pooled D = mean of summary per-model D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: summary cluster count",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-1: pooled bootstrap interval reproduced by an independent bootstrap",
+   "ok": true,
+   "detail": "mine [0.03517, 0.04271] vs [0.03528, 0.04302]"
+  },
+  {
+   "name": "run-1: per-model bootstrap intervals reproduced",
+   "ok": true,
+   "detail": "max bound diff 0.00062"
+  },
+  {
+   "name": "run-1: half-width identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-1: verdict follows the protocol margin rule",
+   "ok": true,
+   "detail": "rule gives 'gap', summary says 'gap remains after sampling noise'"
+  },
+  {
+   "name": "run-1: H1 target: pooled lower bound above 0.015",
+   "ok": true,
+   "detail": "0.03528128697551924"
+  },
+  {
+   "name": "run-1: seed recorded",
+   "ok": true,
+   "detail": "20261202"
+  },
+  {
+   "name": "run-positive-control-a1: models are exactly the 5 protocol models",
+   "ok": true,
+   "detail": "['anthropic_haiku', 'anthropic_opus', 'gpt-3.5-turbo-0125', 'gpt-4', 'llama3-70b']"
+  },
+  {
+   "name": "run-positive-control-a1: split: every cluster is NYT or GlobalOpinionQA, none from the OpinionQA dev slice",
+   "ok": true,
+   "detail": "0 outside cohort"
+  },
+  {
+   "name": "run-positive-control-a1: summary flags",
+   "ok": true,
+   "detail": "positive_control=True"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: pair count equals summary",
+   "ok": true,
+   "detail": "2479 vs 2479"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2479 pairs"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2693601638442028 vs 0.26936016384420286"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2955455358831481 vs 0.2955455358831481"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.29661915759944935 vs 0.29661915759944935"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: D recomputed from pairs",
+   "ok": true,
+   "detail": "-0.0010736217163012816 vs -0.0010736217163012823"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.026185372038945276 vs 0.02618537203894527"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "1.0410008196448184 vs 1.0410008196448188"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: gpt-3.5-turbo-0125: interval contains D",
+   "ok": true,
+   "detail": "[-0.005414474235172484, 0.0032372396548232276]"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2480 pairs"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.24319734056295642 vs 0.24319734056295644"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.27489468080127555 vs 0.27489468080127555"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.27243372206647576 vs 0.27243372206647576"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.002460958734799804 vs 0.002460958734799802"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.03169734023831913 vs 0.03169734023831913"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.9223607180824365 vs 0.9223607180824361"
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: gpt-4: interval contains D",
+   "ok": true,
+   "detail": "[-0.0003231962277335606, 0.005273349388072282]"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: pair count equals summary",
+   "ok": true,
+   "detail": "2479 vs 2479"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2479 pairs"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.26885249461430955 vs 0.2688524946143095"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.29327761413483505 vs 0.29327761413483505"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.29452855154314883 vs 0.2945285515431488"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: D recomputed from pairs",
+   "ok": true,
+   "detail": "-0.0012509374083137668 vs -0.0012509374083137707"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.024425119520525507 vs 0.024425119520525496"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "1.0512152011073093 vs 1.051215201107309"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_haiku: interval contains D",
+   "ok": true,
+   "detail": "[-0.004313484048184949, 0.0016883393365181758]"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: pair count equals summary",
+   "ok": true,
+   "detail": "2341 vs 2341"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2341 pairs"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.22948102827506497 vs 0.22948102827506492"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2607512533851986 vs 0.2607512533851986"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2596185279050424 vs 0.2596185279050424"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.0011327254801561525 vs 0.0011327254801561503"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.03127022511013364 vs 0.031270225110133644"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.9637762287873932 vs 0.9637762287873947"
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: anthropic_opus: interval contains D",
+   "ok": true,
+   "detail": "[-0.0018331594023217157, 0.004164031238043961]"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: pair count equals summary",
+   "ok": true,
+   "detail": "2475 vs 2475"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2475 pairs"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2462763822922322 vs 0.2462763822922322"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2721448389284821 vs 0.2721448389284821"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2745833542179429 vs 0.2745833542179429"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: D recomputed from pairs",
+   "ok": true,
+   "detail": "-0.0024385152894607137 vs -0.0024385152894607154"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.025868456636249926 vs 0.025868456636249957"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "1.0942659751120842 vs 1.0942659751120822"
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: llama3-70b: interval contains D",
+   "ok": true,
+   "detail": "[-0.005383723151056674, 0.0003814729039635316]"
+  },
+  {
+   "name": "run-positive-control-a1: pooled D = mean of 5 per-model D",
+   "ok": true,
+   "detail": "-0.00023387803982396113 vs -0.00023387803982396327"
+  },
+  {
+   "name": "run-positive-control-a1: pooled D = mean of summary per-model D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: summary cluster count",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-positive-control-a1: pooled bootstrap interval reproduced by an independent bootstrap",
+   "ok": true,
+   "detail": "mine [-0.00168, 0.00124] vs [-0.00164, 0.00122]"
+  },
+  {
+   "name": "run-positive-control-a1: per-model bootstrap intervals reproduced",
+   "ok": true,
+   "detail": "max bound diff 0.00028"
+  },
+  {
+   "name": "run-positive-control-a1: half-width identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-positive-control-a1: verdict follows the protocol margin rule",
+   "ok": true,
+   "detail": "rule gives 'tie', summary says 'tie: sampling noise accounts for the gap'"
+  },
+  {
+   "name": "run-positive-control-a1: positive control lands in the tie band",
+   "ok": true,
+   "detail": "tie"
+  },
+  {
+   "name": "run-positive-control-a1: seed recorded",
+   "ok": true,
+   "detail": "20261202"
+  },
+  {
+   "name": "run-rerun-a1: models are exactly the 5 protocol models",
+   "ok": true,
+   "detail": "['anthropic_haiku', 'anthropic_opus', 'gpt-3.5-turbo-0125', 'gpt-4', 'llama3-70b']"
+  },
+  {
+   "name": "run-rerun-a1: split: every cluster is NYT or GlobalOpinionQA, none from the OpinionQA dev slice",
+   "ok": true,
+   "detail": "0 outside cohort"
+  },
+  {
+   "name": "run-rerun-a1: summary flags",
+   "ok": true,
+   "detail": "positive_control=False"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "1 of 2480 pairs"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 2.22e-16"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.26948901364282873 vs 0.26948901364282873"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2786166637526319 vs 0.2786166637526319"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.29658282268897646 vs 0.29658282268897646"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: D recomputed from pairs",
+   "ok": true,
+   "detail": "-0.01796615893634459 vs -0.01796615893634459"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.009127650109803154 vs 0.009127650109803155"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "2.968322483905118 vs 2.9683224839051205"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: interval contains D",
+   "ok": true,
+   "detail": "[-0.025250379071359533, -0.01016465345046905]"
+  },
+  {
+   "name": "run-rerun-a1: gpt-3.5-turbo-0125: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "0 of 2480 pairs"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.24319734056295642 vs 0.24319734056295644"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.2847476961222668 vs 0.2847476961222668"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.27234793683359626 vs 0.27234793683359626"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.012399759288670556 vs 0.012399759288670553"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.04155035555931039 vs 0.04155035555931039"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.7015727273146747 vs 0.7015727273146746"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: interval contains D",
+   "ok": true,
+   "detail": "[0.003875224418666216, 0.02068191250465823]"
+  },
+  {
+   "name": "run-rerun-a1: gpt-4: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "1 of 2480 pairs"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 5.55e-17"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2688708635757732 vs 0.2688708635757732"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.31634473986086115 vs 0.31634473986086115"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.29442643240421873 vs 0.29442643240421873"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.021918307456642437 vs 0.021918307456642434"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.047473876285087924 vs 0.047473876285087944"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.5383080301886534 vs 0.5383080301886529"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: interval contains D",
+   "ok": true,
+   "detail": "[0.015331303049917555, 0.028617881574176083]"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_haiku: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "139 of 2480 pairs"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 5.55e-17"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2445517989495359 vs 0.2445517989495359"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.3767270001544867 vs 0.3767270001544867"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.25926912105599065 vs 0.25926912105599065"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.11745787909849605 vs 0.11745787909849605"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.13217520120495077 vs 0.13217520120495077"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.11134707548985735 vs 0.11134707548985733"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: interval contains D",
+   "ok": true,
+   "detail": "[0.1086186479371915, 0.1264761036710666]"
+  },
+  {
+   "name": "run-rerun-a1: anthropic_opus: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: pair count equals summary",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: pair count equals released files",
+   "ok": true,
+   "detail": "2480 vs 2480"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: clusters equal the released cohort (335)",
+   "ok": true,
+   "detail": "335 scored, 335 released"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: at least 300 of 335 clusters with a defined D",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: pairs with all-zero V (resampled TV undefined, skipped by nanmean; rule not stated in PROTOCOL.md)",
+   "ok": true,
+   "detail": "5 of 2480 pairs"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: per-cluster tv_v recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: per-cluster tv_seq recomputed from released files",
+   "ok": true,
+   "detail": "max diff 1.11e-16"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: per-pair tv_v multiset equals released files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: mean_tv_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.24686458388762886 vs 0.24686458388762886"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: mean_tv_seq recomputed from pairs",
+   "ok": true,
+   "detail": "0.3361456773944708 vs 0.33614567739447077"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: mean_tv_resampled_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.2743952079352201 vs 0.2743952079352201"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: D recomputed from pairs",
+   "ok": true,
+   "detail": "0.06175046945925072 vs 0.06175046945925072"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: gap_seq_minus_v recomputed from pairs",
+   "ok": true,
+   "detail": "0.08928109350684196 vs 0.08928109350684195"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: share_explained recomputed from pairs",
+   "ok": true,
+   "detail": "0.3083589477483434 vs 0.3083589477483433"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: identity D = mean_tv_seq - mean_tv_resampled_v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: interval contains D",
+   "ok": true,
+   "detail": "[0.05488880249990656, 0.06877408318550098]"
+  },
+  {
+   "name": "run-rerun-a1: llama3-70b: ordering V below Seq (Table 1a)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: pooled D = mean of 5 per-model D",
+   "ok": true,
+   "detail": "0.03911205127334304 vs 0.03911205127334304"
+  },
+  {
+   "name": "run-rerun-a1: pooled D = mean of summary per-model D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: summary cluster count",
+   "ok": true,
+   "detail": "335"
+  },
+  {
+   "name": "run-rerun-a1: pooled bootstrap interval reproduced by an independent bootstrap",
+   "ok": true,
+   "detail": "mine [0.03528, 0.04282] vs [0.03526, 0.04295]"
+  },
+  {
+   "name": "run-rerun-a1: per-model bootstrap intervals reproduced",
+   "ok": true,
+   "detail": "max bound diff 0.00053"
+  },
+  {
+   "name": "run-rerun-a1: half-width identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-rerun-a1: verdict follows the protocol margin rule",
+   "ok": true,
+   "detail": "rule gives 'gap', summary says 'gap remains after sampling noise'"
+  },
+  {
+   "name": "run-rerun-a1: H1 target: pooled lower bound above 0.015",
+   "ok": true,
+   "detail": "0.035261385616109545"
+  },
+  {
+   "name": "run-rerun-a1: seed recorded",
+   "ok": true,
+   "detail": "20261203"
+  },
+  {
+   "name": "run-1: gpt-3.5-turbo-0125: mean tv_resampled_v reproduced by independent resampling",
+   "ok": true,
+   "detail": "mine 0.29672, diff 0.00007"
+  },
+  {
+   "name": "run-1: gpt-4: mean tv_resampled_v reproduced by independent resampling",
+   "ok": true,
+   "detail": "mine 0.27239, diff 0.00012"
+  },
+  {
+   "name": "run-1: anthropic_haiku: mean tv_resampled_v reproduced by independent resampling",
+   "ok": true,
+   "detail": "mine 0.29463, diff 0.00014"
+  },
+  {
+   "name": "run-1: anthropic_opus: mean tv_resampled_v reproduced by independent resampling",
+   "ok": true,
+   "detail": "mine 0.25936, diff 0.00007"
+  },
+  {
+   "name": "run-1: llama3-70b: mean tv_resampled_v reproduced by independent resampling",
+   "ok": true,
+   "detail": "mine 0.27452, diff 0.00017"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "gpt-4: per-cluster tv_seq recomputed from released files"
+   ]
+  },
+  {
+   "name": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "gpt-3.5-turbo-0125: per-cluster tv_v recomputed from released files",
+    "gpt-3.5-turbo-0125: per-pair tv_v multiset equals released files",
+    "gpt-3.5-turbo-0125: mean_tv_v recomputed from pairs",
+    "gpt-3.5-turbo-0125: gap_seq_minus_v recomputed from pairs"
+   ]
+  },
+  {
+   "name": "summary score change",
+   "rejected": true,
+   "failed_checks": [
+    "pooled D = mean of 5 per-model D",
+    "pooled D = mean of summary per-model D"
+   ]
+  },
+  {
+   "name": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "gpt-3.5-turbo-0125: pair count equals summary",
+    "gpt-3.5-turbo-0125: pair count equals released files",
+    "gpt-3.5-turbo-0125: clusters equal the released cohort (335)",
+    "gpt-3.5-turbo-0125: per-cluster tv_v recomputed from released files"
+   ]
+  },
+  {
+   "name": "membership swap to dev slice",
+   "rejected": true,
+   "failed_checks": [
+    "split: every cluster is NYT or GlobalOpinionQA, none from the OpinionQA dev slice",
+    "gpt-3.5-turbo-0125: clusters equal the released cohort (335)",
+    "gpt-3.5-turbo-0125: per-cluster tv_v recomputed from released files",
+    "gpt-3.5-turbo-0125: per-cluster tv_seq recomputed from released files"
+   ]
+  },
+  {
+   "name": "label flip (model)",
+   "rejected": true,
+   "failed_checks": [
+    "gpt-3.5-turbo-0125: pair count equals summary",
+    "gpt-3.5-turbo-0125: pair count equals released files",
+    "gpt-3.5-turbo-0125: per-cluster tv_v recomputed from released files",
+    "gpt-3.5-turbo-0125: per-cluster tv_seq recomputed from released files"
+   ]
+  },
+  {
+   "name": "label flip (verdict)",
+   "rejected": true,
+   "failed_checks": [
+    "verdict follows the protocol margin rule"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.03900308774001659,
+  "run-1": {
+   "pooled_D": 0.03900308774001659,
+   "pooled_ci95_independent": [
+    0.03516670265787599,
+    0.04271306496329284
+   ],
+   "per_model_D": {
+    "gpt-3.5-turbo-0125": -0.0181702054087612,
+    "gpt-4": 0.012240455865438149,
+    "anthropic_haiku": 0.021847222694755822,
+    "anthropic_opus": 0.1172973236843884,
+    "llama3-70b": 0.06180064186426177
+   }
+  },
+  "run-positive-control-a1": {
+   "pooled_D": -0.00023387803982396113,
+   "pooled_ci95_independent": [
+    -0.001682815732158016,
+    0.0012407899766648097
+   ],
+   "per_model_D": {
+    "gpt-3.5-turbo-0125": -0.0010736217163012816,
+    "gpt-4": 0.002460958734799804,
+    "anthropic_haiku": -0.0012509374083137668,
+    "anthropic_opus": 0.0011327254801561525,
+    "llama3-70b": -0.0024385152894607137
+   }
+  },
+  "run-rerun-a1": {
+   "pooled_D": 0.03911205127334304,
+   "pooled_ci95_independent": [
+    0.03527940789511112,
+    0.04282310954725509
+   ],
+   "per_model_D": {
+    "gpt-3.5-turbo-0125": -0.01796615893634459,
+    "gpt-4": 0.012399759288670556,
+    "anthropic_haiku": 0.021918307456642437,
+    "anthropic_opus": 0.11745787909849605,
+    "llama3-70b": 0.06175046945925072
+   }
+  },
+  "independent_mean_tv_resampled_v": {
+   "gpt-3.5-turbo-0125": 0.29671745289932294,
+   "gpt-4": 0.27238704534640445,
+   "anthropic_haiku": 0.2946348312071055,
+   "anthropic_opus": 0.2593627165487522,
+   "llama3-70b": 0.27451959253637703
+  }
+ }
+}

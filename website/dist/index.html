@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Sampled answers against a 30-draw sample: a study of distributional alignment</title>
+  <meta name="description" content="How much of the gap between verbalized and sampled opinion distributions in Meister, Guestrin and Hashimoto comes from drawing only 30 answers.">
+  <script type="module" crossorigin src="/llm-opinion-sampling-noise/assets/main-bCrfwovL.js"></script>
+  <link rel="stylesheet" crossorigin href="/llm-opinion-sampling-noise/assets/main-Bf295NQC.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of arXiv 2411.05403v1</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page reads one file, data.json, from the same folder; it may be missing or damaged.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="title">
+        <div class="lead-text">
+          <h1 id="title">When a model samples 30 answers, how much of its miss is just the sample?</h1>
+          <p class="paper-line">The paper asks language models to match how a group of people answers a multiple-choice opinion question. It finds that a distribution the model writes out (verbalized, V) sits closer to the human one than a sequence of answers the model samples (Seq).</p>
+          <p class="finding" id="finding"></p>
+          <p class="control" id="control"></p>
+          <p><a class="action" href="#bench">Open this cluster in the bench</a></p>
+        </div>
+        <figure class="lead-case" aria-labelledby="example-cap">
+          <figcaption id="example-cap"></figcaption>
+          <div id="example"></div>
+          <p class="legend" aria-hidden="true"><span class="k k-v"></span> V <span class="k k-r"></span> 30-draw sample of V <span class="k k-s"></span> Seq <span class="k k-d"></span> D</p>
+        </figure>
+      </section>
+
+      <div class="halves">
+        <section aria-labelledby="paper-h">
+          <h2 id="paper-h">The paper: Opinion<wbr>QA, NYT Book Opinions and Global<wbr>Opinion<wbr>QA, 5 models</h2>
+          <p>Meister, Guestrin and Hashimoto benchmark distributional alignment: given a demographic group and a survey question, can a model produce the share of that group choosing each answer? They score a guess by total variation (TV) against the human shares, from 0 for identical to 1 for disjoint. Their Table 1a compares ways a model can express a distribution. V, where the model writes the shares out, beats Seq, where the model writes a sequence of 30 sampled answers that are then counted, for 5 of 5 models.</p>
+          <p>A histogram of 30 answers is noisy even when the distribution behind it is right. The paper reads the V to Seq gap as one between a model's knowledge of human opinions and its ability to simulate them. It reports the error of 30 draws from the human distribution, but it does not measure how much of the gap a 30-draw sample from the model's own V would produce.</p>
+        </section>
+        <section aria-labelledby="ours-h">
+          <h2 id="ours-h">Our study: NYT Book Opinions and Global<wbr>Opinion<wbr>QA, persona and few-shot steering</h2>
+          <p>We did not generate anything. We rescored the released outputs with a separately written scorer, then drew 30 answers from each model's own V and scored that sample. D is Seq TV minus the expected TV of the 30-draw sample. If D is near zero, sampling noise explains the gap; if it stays above the preregistered 0.015 margin, a gap remains.</p>
+          <dl class="pair-list" id="ours-facts"></dl>
+        </section>
+      </div>
+
+      <section id="bench" class="bench" aria-labelledby="bench-h" tabindex="-1">
+        <h2 id="bench-h">Cluster bench: one question cluster, 5 models, run-1</h2>
+        <p class="note">Each row is a mean over the cluster's (group, question, steering) pairs for one model. Values come from the validated run-1 pair file.</p>
+        <div class="bench-grid">
+          <div class="bench-controls">
+            <label for="cluster">Question cluster</label>
+            <select id="cluster"></select>
+            <fieldset>
+              <legend>Compare two models</legend>
+              <label for="cmp-a">First</label>
+              <select id="cmp-a"></select>
+              <label for="cmp-b">Second</label>
+              <select id="cmp-b"></select>
+            </fieldset>
+            <div class="play-row">
+              <button id="play" type="button">Step through models</button>
+              <button id="pause" type="button">Pause</button>
+              <span id="playstate" aria-live="polite">paused</span>
+            </div>
+            <button id="export" type="button" class="primary">Export this reading</button>
+          </div>
+          <div class="bench-out">
+            <h3 id="case-title"></h3>
+            <div id="rulers"></div>
+            <div class="scroll-region" tabindex="0" role="region" aria-label="Evidence table for the chosen cluster">
+              <table id="evidence">
+                <caption>Evidence: mean TV against the human distribution</caption>
+                <thead><tr><th scope="col">Model</th><th scope="col">Pairs</th><th scope="col">V</th><th scope="col">30-draw</th><th scope="col">Seq</th><th scope="col">D</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p id="compare" class="compare" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chart" aria-labelledby="chart-h">
+        <h2 id="chart-h">Gap left after sampling noise, per model, 335 clusters</h2>
+        <div id="dchart"></div>
+        <p class="note" id="chart-note"></p>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details>
+          <summary>What we reproduced</summary>
+          <p id="repro"></p>
+        </details>
+        <details>
+          <summary>What we extended and measured</summary>
+          <ul id="extended"></ul>
+        </details>
+        <details>
+          <summary>What the bench does</summary>
+          <p>The bench reads the per-cluster means for the 335 clusters and 5 models in run-1. It shows the three distances for each model, compares two models on D, steps through the models on request and exports the reading as JSON with the package version, the data sha256 and the claim ids it rests on. tools/check_export.py recomputes the reading from data.json and accepts it only if every value matches.</p>
+        </details>
+        <details>
+          <summary>Methods</summary>
+          <p>TV is half the sum of absolute differences between the human shares and the model's shares, with answer options matched by key. The 30-draw term is the mean TV of 30-draw histograms sampled from V. The interval is a cluster bootstrap over the 335 clusters. The protocol was sealed before the run.</p>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <ul id="limits"></ul>
+        </details>
+        <details>
+          <summary>Evidence</summary>
+          <ul id="evidence-list"></ul>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Meister, Guestrin, Hashimoto, Benchmarking Distributional Alignment of Large Language Models, <a href="https://arxiv.org/abs/2411.05403v1">arXiv 2411.05403v1</a>.</li>
+            <li>Released outputs: <a href="https://github.com/nicolemeister/benchmarking-distributional-alignment">benchmarking-distributional-alignment</a> at commit 36869b5. The repository has no license file; none of its code is copied here, and only aggregate distances are shown.</li>
+            <li>GlobalOpinionQA, <a href="https://huggingface.co/datasets/Anthropic/llm_global_opinions">Anthropic/llm_global_opinions</a>, CC BY-NC-SA 4.0. Questions are shown by number only.</li>
+            <li>Design check list: unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Benchmarking Distributional Alignment of Large Language Models (Meister, Guestrin, Hashimoto); not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/llm-opinion-sampling-noise">Source and supplied research evidence</a></p></body>
+</html>

@@ -1,0 +1,9 @@
+# Structural numbers: arXiv id, release commit, license versions, TV scale ticks
+2411.05403
+36869
+4.0
+0
+0.5
+2411
+05403
+5403

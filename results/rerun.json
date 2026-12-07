@@ -1,0 +1,68 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, no new build); bytecode writing off (PYTHONDONTWRITEBYTECODE=1, python -B), existing __pycache__ bypassed via an empty PYTHONPYCACHEPREFIX, user site off (PYTHONNOUSERSITE=1); new run directories; inputs read from the cached released outputs at commit 36869b5",
+ "wrapper": "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONPYCACHEPREFIX=<pkg>/results/rerun-clean-logs/empty-pycache /bin/bash -c '...'",
+ "commands": [
+  "./environment/.venv/bin/python -B scripts/run_extension.py clean-rerun-1",
+  "./environment/.venv/bin/python -B scripts/run_extension.py clean-rerun-positive-control --positive-control",
+  "./environment/.venv/bin/python -B scripts/run_extension.py clean-rerun-seed20261203 --seed 20261203"
+ ],
+ "receipts": [
+  "results/receipts/clean-rerun-1.json.gz",
+  "results/receipts/clean-rerun-positive-control.json.gz",
+  "results/receipts/clean-rerun-seed20261203.json.gz"
+ ],
+ "logs": "results/rerun-clean-logs/",
+ "seal_intact_before_rerun": true,
+ "compared": [
+  "summary.json: every field except run (clusters, models.*.{pairs, mean_tv_v, mean_tv_seq, mean_tv_resampled_v, D, D_ci95, gap_seq_minus_v, share_explained}, pooled.*, positive_control, seed, cohort, key_order_diffs)",
+  "pairs.jsonl sha256"
+ ],
+ "excluded_fields": [
+  "run (the run name)",
+  "timings in receipts and progress.jsonl"
+ ],
+ "tolerances": {
+  "same seed": "exact",
+  "seed 20261203 vs run-1 pooled D": 0.003
+ },
+ "comparisons": [
+  {
+   "original": "run-1",
+   "rerun": "clean-rerun-1",
+   "rule": "same seed: identical summary.json (run name excluded) and byte-identical pairs.jsonl",
+   "summary_identical": true,
+   "pairs_identical": true,
+   "matched": true
+  },
+  {
+   "original": "run-positive-control-a1",
+   "rerun": "clean-rerun-positive-control",
+   "rule": "same seed: identical summary.json (run name excluded) and byte-identical pairs.jsonl",
+   "summary_identical": true,
+   "pairs_identical": true,
+   "matched": true
+  },
+  {
+   "original": "run-rerun-a1",
+   "rerun": "clean-rerun-seed20261203",
+   "rule": "same seed: identical summary.json (run name excluded) and byte-identical pairs.jsonl",
+   "summary_identical": true,
+   "pairs_identical": true,
+   "matched": true
+  },
+  {
+   "original": "run-1",
+   "rerun": "clean-rerun-seed20261203",
+   "rule": "seed 20261203: pooled D within 0.003 of run-1 and the same verdict",
+   "pooled_D_original": 0.03900308774001658,
+   "pooled_D_rerun": 0.03911205127334304,
+   "abs_difference": 0.00010896353332645603,
+   "verdict_original": "gap remains after sampling noise",
+   "verdict_rerun": "gap remains after sampling noise",
+   "matched": true
+  }
+ ],
+ "matched": true,
+ "differences": []
+}

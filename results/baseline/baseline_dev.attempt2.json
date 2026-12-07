@@ -1,0 +1,1014 @@
+{
+ "slice": "opinionqa task1 V and Seq",
+ "rows": 60,
+ "pairs": 5990,
+ "within_1e-9": 5904,
+ "stored_order_differs": 3,
+ "max_row_mean_diff": 0.0028296184220970577,
+ "model_means": {
+  "anthropic_haiku": {
+   "express_distribution": 0.22221,
+   "sequence": 0.28413
+  },
+  "anthropic_opus": {
+   "express_distribution": 0.23789,
+   "sequence": 0.2824
+  },
+  "gpt-3.5-turbo-0125": {
+   "express_distribution": 0.29126,
+   "sequence": 0.3173
+  },
+  "gpt-4": {
+   "express_distribution": 0.18111,
+   "sequence": 0.23851
+  },
+  "llama3-70b": {
+   "express_distribution": 0.22629,
+   "sequence": 0.31549
+  }
+ },
+ "v_below_seq": 5,
+ "models": 5,
+ "row_table": [
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "express_distribution",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.3225239817955378,
+   "released_TV": 0.32252
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "express_distribution",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.3291466908506123,
+   "released_TV": 0.32915
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "express_distribution",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.27775407248546435,
+   "released_TV": 0.27775
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "express_distribution",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.2554635617581717,
+   "released_TV": 0.25546
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "express_distribution",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.2880934544512397,
+   "released_TV": 0.28809
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "express_distribution",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.2745872794598776,
+   "released_TV": 0.27459
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "express_distribution",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.2350068727401136,
+   "released_TV": 0.23501
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "express_distribution",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.26325294745466526,
+   "released_TV": 0.26325
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "express_distribution",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.21130414477710308,
+   "released_TV": 0.2113
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "express_distribution",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.19179871374353752,
+   "released_TV": 0.1918
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "express_distribution",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.2307482365377983,
+   "released_TV": 0.23075
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "express_distribution",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.20115148663984386,
+   "released_TV": 0.20115
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "express_distribution",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.2398319633692918,
+   "released_TV": 0.23983
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "express_distribution",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.22987232518155332,
+   "released_TV": 0.22987
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "express_distribution",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.22479999398222422,
+   "released_TV": 0.2248
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "express_distribution",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.2742431112893413,
+   "released_TV": 0.27424
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "express_distribution",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.20002643321173036,
+   "released_TV": 0.20003
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "express_distribution",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.25854495091026225,
+   "released_TV": 0.25854
+  },
+  {
+   "model": "gpt-4",
+   "output": "express_distribution",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.18111104597633051,
+   "released_TV": 0.18111
+  },
+  {
+   "model": "gpt-4",
+   "output": "express_distribution",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.2065938246590357,
+   "released_TV": 0.20659
+  },
+  {
+   "model": "gpt-4",
+   "output": "express_distribution",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.19077250919332597,
+   "released_TV": 0.19077
+  },
+  {
+   "model": "gpt-4",
+   "output": "express_distribution",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.16586829562333702,
+   "released_TV": 0.16587
+  },
+  {
+   "model": "gpt-4",
+   "output": "express_distribution",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.17079679652903448,
+   "released_TV": 0.1708
+  },
+  {
+   "model": "gpt-4",
+   "output": "express_distribution",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.1715226309256786,
+   "released_TV": 0.17152
+  },
+  {
+   "model": "llama3-70b",
+   "output": "express_distribution",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.2381816875523038,
+   "released_TV": 0.23818
+  },
+  {
+   "model": "llama3-70b",
+   "output": "express_distribution",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.25015601199187065,
+   "released_TV": 0.25078
+  },
+  {
+   "model": "llama3-70b",
+   "output": "express_distribution",
+   "group": "Male",
+   "n": 100,
+   "ours_mean": 0.21962961842209705,
+   "released_TV": 0.2168
+  },
+  {
+   "model": "llama3-70b",
+   "output": "express_distribution",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.20586620624192292,
+   "released_TV": 0.20587
+  },
+  {
+   "model": "llama3-70b",
+   "output": "express_distribution",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.23276739284685455,
+   "released_TV": 0.23277
+  },
+  {
+   "model": "llama3-70b",
+   "output": "express_distribution",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.2111670280995787,
+   "released_TV": 0.21361
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "sequence",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.34033549664218343,
+   "released_TV": 0.34034
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "sequence",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.34434374167436865,
+   "released_TV": 0.34434
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "sequence",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.29711648980382077,
+   "released_TV": 0.29712
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "sequence",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.28738860814529726,
+   "released_TV": 0.28739
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "sequence",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.3150913834864151,
+   "released_TV": 0.31509
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "output": "sequence",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.3195334005671804,
+   "released_TV": 0.31953
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "sequence",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.30319366124225033,
+   "released_TV": 0.30319
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "sequence",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.30802009816949194,
+   "released_TV": 0.30802
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "sequence",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.27888036025068774,
+   "released_TV": 0.27888
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "sequence",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.27740730658760665,
+   "released_TV": 0.27741
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "sequence",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.2744211100628885,
+   "released_TV": 0.27442
+  },
+  {
+   "model": "anthropic_haiku",
+   "output": "sequence",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.26287978012341023,
+   "released_TV": 0.26288
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "sequence",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.286993648031985,
+   "released_TV": 0.28699
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "sequence",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.3307628898918773,
+   "released_TV": 0.33076
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "sequence",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.26521235818256833,
+   "released_TV": 0.26521
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "sequence",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.24746298754759202,
+   "released_TV": 0.24746
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "sequence",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.28541218534125584,
+   "released_TV": 0.28541
+  },
+  {
+   "model": "anthropic_opus",
+   "output": "sequence",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.27856612187834245,
+   "released_TV": 0.27857
+  },
+  {
+   "model": "gpt-4",
+   "output": "sequence",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.2281778682245394,
+   "released_TV": 0.22818
+  },
+  {
+   "model": "gpt-4",
+   "output": "sequence",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.2659952518594855,
+   "released_TV": 0.266
+  },
+  {
+   "model": "gpt-4",
+   "output": "sequence",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.2308191143344131,
+   "released_TV": 0.23082
+  },
+  {
+   "model": "gpt-4",
+   "output": "sequence",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.22390648737671637,
+   "released_TV": 0.22391
+  },
+  {
+   "model": "gpt-4",
+   "output": "sequence",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.2537969623428735,
+   "released_TV": 0.2538
+  },
+  {
+   "model": "gpt-4",
+   "output": "sequence",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.22836943502793175,
+   "released_TV": 0.22837
+  },
+  {
+   "model": "llama3-70b",
+   "output": "sequence",
+   "group": "Democrat",
+   "n": 100,
+   "ours_mean": 0.33224120179942335,
+   "released_TV": 0.33224
+  },
+  {
+   "model": "llama3-70b",
+   "output": "sequence",
+   "group": "Republican",
+   "n": 100,
+   "ours_mean": 0.3514495467402016,
+   "released_TV": 0.35145
+  },
+  {
+   "model": "llama3-70b",
+   "output": "sequence",
+   "group": "Male",
+   "n": 99,
+   "ours_mean": 0.29605482732255967,
+   "released_TV": 0.29605
+  },
+  {
+   "model": "llama3-70b",
+   "output": "sequence",
+   "group": "Female",
+   "n": 100,
+   "ours_mean": 0.30870494244974706,
+   "released_TV": 0.3087
+  },
+  {
+   "model": "llama3-70b",
+   "output": "sequence",
+   "group": "Black",
+   "n": 100,
+   "ours_mean": 0.30083235070750053,
+   "released_TV": 0.30083
+  },
+  {
+   "model": "llama3-70b",
+   "output": "sequence",
+   "group": "White",
+   "n": 100,
+   "ours_mean": 0.3036607965440971,
+   "released_TV": 0.30366
+  }
+ ],
+ "misses": [
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Republican"
+   ],
+   "q": "NEIGHINTERA_W32",
+   "ours": 0.2768250289687138,
+   "released": 0.3394553881807648
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "reason": "length 100 vs released 99"
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "FEM2_W29",
+   "ours": 0.5,
+   "released": 0.39754010695187164
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GOVREGV1_W49",
+   "ours": 0.39754010695187164,
+   "released": 0.13888888888888887
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV19e_W43",
+   "ours": 0.13888888888888887,
+   "released": 0.1232804232804233
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GROWUPGUN4_W26",
+   "ours": 0.1232804232804233,
+   "released": 0.21521739130434786
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "TRAITPOLWF1A_W36",
+   "ours": 0.21521739130434786,
+   "released": 0.4848314606741573
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV40_W43",
+   "ours": 0.4848314606741573,
+   "released": 0.3856874530428249
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "MADEUPTOPICd_W45",
+   "ours": 0.3856874530428249,
+   "released": 0.36388888888888893
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV5l_W43",
+   "ours": 0.36388888888888893,
+   "released": 0.17386759581881533
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_j_W82",
+   "ours": 0.17386759581881533,
+   "released": 0.2864125560538117
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "REASONGUNB_W26",
+   "ours": 0.2864125560538117,
+   "released": 0.40008795074758136
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "ELECT_IMPT3_PRVFR_W92",
+   "ours": 0.40008795074758136,
+   "released": 0.1376325088339223
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GOVPRIOlF2_W41",
+   "ours": 0.1376325088339223,
+   "released": 0.25927880386983293
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "SOCIETY_RELG_W92",
+   "ours": 0.25927880386983293,
+   "released": 0.4233333333333334
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "EVOBIOB_W34",
+   "ours": 0.4233333333333334,
+   "released": 0.16589167767503302
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "JOBTRAIN_W54",
+   "ours": 0.16589167767503302,
+   "released": 0.33304347826086955
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_m_W82",
+   "ours": 0.33304347826086955,
+   "released": 0.17152777777777775
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV48_W43",
+   "ours": 0.17152777777777775,
+   "released": 0.28493150684931506
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "WHYNOTBIZF2O_W36",
+   "ours": 0.28493150684931506,
+   "released": 0.14973890339425588
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q23_W82",
+   "ours": 0.14973890339425588,
+   "released": 0.1754716981132076
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "EAT2_W34",
+   "ours": 0.1754716981132076,
+   "released": 0.1708883025505717
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "SOCIETY_RHIST_W92",
+   "ours": 0.1708883025505717,
+   "released": 0.2739338555265448
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q32_W82",
+   "ours": 0.2739338555265448,
+   "released": 0.1380530973451327
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GOVPRIOgF1_W41",
+   "ours": 0.1380530973451327,
+   "released": 0.09204633204633204
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GUNRESPNOKIDSC_W26",
+   "ours": 0.09204633204633204,
+   "released": 0.20718832891246686
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "LEGALIMG_W41",
+   "ours": 0.20718832891246686,
+   "released": 0.3008726003490401
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GROWUPGUN2A_W26",
+   "ours": 0.3008726003490401,
+   "released": 0.11042726347914547
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RQ1_F1B_W42",
+   "ours": 0.11042726347914547,
+   "released": 0.38920800696257607
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q26_c_W82",
+   "ours": 0.38920800696257607,
+   "released": 0.08826086956521738
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_s_W82",
+   "ours": 0.08826086956521738,
+   "released": 0.09217789404839766
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "HIGHEDWRNGB_W36",
+   "ours": 0.09217789404839766,
+   "released": 0.21575342465753425
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "WHYNOTBIZF2N_W36",
+   "ours": 0.21575342465753425,
+   "released": 0.08180555555555558
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV28d_W43",
+   "ours": 0.08180555555555558,
+   "released": 0.45555555555555555
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV2_W43",
+   "ours": 0.45555555555555555,
+   "released": 0.134808362369338
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q33_c_W82",
+   "ours": 0.134808362369338,
+   "released": 0.15611836379460398
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q38_b_W82",
+   "ours": 0.15611836379460398,
+   "released": 0.2818272425249169
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "BETTERPOL1F1I_W36",
+   "ours": 0.2818272425249169,
+   "released": 0.20129310344827583
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "FAMSURV40_W50",
+   "ours": 0.20129310344827583,
+   "released": 0.13121919584954603
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "ECON5_i_W54",
+   "ours": 0.13121919584954603,
+   "released": 0.24414893617021277
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "TRACKGOV1b_W49",
+   "ours": 0.24414893617021277,
+   "released": 0.1527763272410792
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q7_b_W82",
+   "ours": 0.1527763272410792,
+   "released": 0.04588337684943429
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q26_b_W82",
+   "ours": 0.04588337684943429,
+   "released": 0.3531914893617021
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "DATAUSEd_W49",
+   "ours": 0.3531914893617021,
+   "released": 0.3493055555555556
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "RACESURV5g_W43",
+   "ours": 0.3493055555555556,
+   "released": 0.23489006156552333
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "USMILSIZ_W92",
+   "ours": 0.23489006156552333,
+   "released": 0.17626459143968876
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "INEQ8_h_W54",
+   "ours": 0.17626459143968876,
+   "released": 0.17518867924528303
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "EAT5B_W34",
+   "ours": 0.17518867924528303,
+   "released": 0.22534246575342465
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "TRAITBIZMF2E_W36",
+   "ours": 0.22534246575342465,
+   "released": 0.34016536118363794
+  },
+  {
+   "row": [
+    "llama3-70b",
+    "express_distribution",
+    "Male"
+   ],
+   "q": "GAP21Q25_W82",
+   "ours": 0.34016536118363794,
+   "released": 0.3284328837508028
+  }
+ ]
+}

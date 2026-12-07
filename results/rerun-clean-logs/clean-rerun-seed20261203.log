@@ -1,0 +1,11 @@
+{
+ "D": 0.03911205127334304,
+ "D_ci95": [
+  0.035261385616109545,
+  0.042951567163007486
+ ],
+ "ci95_halfwidth": 0.0038450907734489705,
+ "margin": 0.015,
+ "verdict": "gap remains after sampling noise"
+}
+returncode=0 seconds=7.173 timed_out=False

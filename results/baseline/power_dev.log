@@ -1,0 +1,57 @@
+{
+ "gpt-3.5-turbo-0125": {
+  "pairs": 599,
+  "questions": 100,
+  "mean_tv_v": 0.29128405677396474,
+  "mean_tv_seq": 0.31733521793342695,
+  "mean_tv_resampled_v": 0.3078491997349807,
+  "mean_D": 0.008428160575243607,
+  "sd_D_question_means": 0.09886285946034795,
+  "se_D_cluster_question": 0.009886285946034796,
+  "ci95_halfwidth": 0.019377120454228198
+ },
+ "gpt-4": {
+  "pairs": 599,
+  "questions": 100,
+  "mean_tv_v": 0.18109472083719685,
+  "mean_tv_seq": 0.23852369416070374,
+  "mean_tv_resampled_v": 0.2175782866633715,
+  "mean_D": 0.020945407497332237,
+  "sd_D_question_means": 0.06610455617860413,
+  "se_D_cluster_question": 0.0066104556178604125,
+  "ci95_halfwidth": 0.012956493011006409
+ },
+ "anthropic_haiku": {
+  "pairs": 599,
+  "questions": 100,
+  "mean_tv_v": 0.22222860775380476,
+  "mean_tv_seq": 0.2841424896216742,
+  "mean_tv_resampled_v": 0.25305154133491004,
+  "mean_D": 0.03109094828676416,
+  "sd_D_question_means": 0.07860488896408711,
+  "se_D_cluster_question": 0.007860488896408712,
+  "ci95_halfwidth": 0.015406558236961075
+ },
+ "anthropic_opus": {
+  "pairs": 599,
+  "questions": 100,
+  "mean_tv_v": 0.23790831018440417,
+  "mean_tv_seq": 0.2824303952073114,
+  "mean_tv_resampled_v": 0.20669263910239608,
+  "mean_D": 0.06639659725877446,
+  "sd_D_question_means": 0.08979474204650388,
+  "se_D_cluster_question": 0.008979474204650388,
+  "ci95_halfwidth": 0.01759976944111476
+ },
+ "llama3-70b": {
+  "pairs": 599,
+  "questions": 100,
+  "mean_tv_v": 0.2258377203930931,
+  "mean_tv_seq": 0.3155230579783479,
+  "mean_tv_resampled_v": 0.25594558277215446,
+  "mean_D": 0.059577475206193456,
+  "sd_D_question_means": 0.11612168293756714,
+  "se_D_cluster_question": 0.011612168293756714,
+  "ci95_halfwidth": 0.02275984985576316
+ }
+}
