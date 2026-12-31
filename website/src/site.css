@@ -89,3 +89,6 @@ details { border-bottom: 1px solid var(--hair); padding: 0.25rem 0; }
 summary { cursor: pointer; font: 600 0.9375rem var(--sans); display: flex; align-items: center; }
 footer { border-top: 1px solid var(--rule); padding-top: 1rem; padding-bottom: 2rem; font: 0.8125rem/1.5 var(--sans); color: var(--muted); }
 .bench-grid > *, .lead > * { min-width: 0; }
+
+.bench-controls label, .bench-controls fieldset { min-width: 0; }
+.bench-controls select { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
