@@ -1,5 +1,7 @@
 # Sampling noise in verbalized vs sampled opinion distributions
 
+[Study website](https://harsh23kashyap.github.io/llm-opinion-sampling-noise/)
+
 An independent study of "Benchmarking Distributional Alignment of Large Language Models" (Meister, Guestrin, Hashimoto, arXiv 2411.05403v1), rescored from the authors' released outputs.
 
 ## Question
